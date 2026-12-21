@@ -1,6 +1,6 @@
 {
-  "name": "Toán Vững Gốc V4.7.8 TEST",
-  "short_name": "Toán Vững Gốc",
+  "name": "Khám phá lớp 5",
+  "short_name": "Khám phá lớp 5",
   "lang": "vi",
   "start_url": "./index.html",
   "scope": "./",
@@ -18,5 +18,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "description": "Học và ôn tập Toán, Khoa học, Lịch sử, Địa lí và Công nghệ lớp 5."
 }

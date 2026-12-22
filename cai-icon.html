@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c69c5">
+<meta name="application-name" content="Khám phá lớp 5">
+<meta name="apple-mobile-web-app-title" content="Khám phá lớp 5">
+<link rel="manifest" href="manifest.webmanifest?v=4716">
+<link rel="icon" href="icon-kp5-32.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-kp5-192.png">
+<title>Cài icon – Khám phá lớp 5</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#25435a;background:#edf5fc}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px}
+main{width:min(100%,430px);background:#fff;border:1px solid #d7e5f3;border-radius:20px;box-shadow:0 12px 40px #1b58941a;padding:28px;text-align:center}
+img{display:block;width:106px;height:106px;border-radius:24px;margin:0 auto 16px;box-shadow:0 5px 14px #225c9620}
+h1{font-size:24px;line-height:1.25;margin:0 0 8px;letter-spacing:-.3px;color:#154e8c}
+.subtitle{font-size:14px;color:#5b7083;margin:0 0 20px}
+.status{border:1px solid #d6e5f5;background:#f1f7ff;border-radius:11px;min-height:60px;display:grid;place-items:center;padding:11px;font-size:14px;line-height:1.55;margin-bottom:14px}
+.status.ready{background:#ecf8f0;border-color:#c8e7d3;color:#226341}
+.status.confirm{background:#fff8dc;color:#71550c;border-color:#eee1aa}
+button,a.action{font-family:inherit;font-size:15px;font-weight:600;line-height:1.3;min-height:47px;border-radius:10px;padding:11px 13px;width:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+button.primary{background:#216cc3;color:#fff;border:1px solid #216cc3}button.primary:hover:not(:disabled){background:#165da8}
+button.primary:disabled{opacity:.58;cursor:wait}
+button.secondary,a.action{background:#edf4fc;color:#20578d;border:1px solid #d4e4f5;margin-top:9px}
+button:focus-visible,a:focus-visible{outline:3px solid #f2a83c;outline-offset:2px}
+[hidden]{display:none!important}
+#help{text-align:left;border-top:1px solid #e2ebf3;margin-top:16px;padding-top:14px;font-size:13px;line-height:1.6;color:#40566b}#help p{margin:7px 0}
+.version{font-size:11px;color:#7c90a2;margin-top:18px}
+@media(max-width:390px){body{padding:14px}main{padding:22px}h1{font-size:21px}}
+</style>
+<script>
+(()=>{'use strict';
+  let promptEvent=null, ready=false, prompting=false, completed=false, requested=false, ui=null, failed=false, fallbackTimer=0;
+  const installedMode=()=>window.matchMedia('(display-mode: standalone)').matches||window.matchMedia('(display-mode: window-controls-overlay)').matches||navigator.standalone===true;
+  function setStatus(text,style=''){if(ui){ui.status.textContent=text;ui.status.className='status'+(style?' '+style:'')}}
+  function render(){
+    if(!ui)return;
+    ui.install.disabled=prompting||(!ready&&!failed);
+    ui.install.hidden=completed||requested;
+    ui.install.textContent=prompting?'ĐANG MỞ HỘP CÀI…':failed?'THỬ LẠI BỘ CÀI':'CÀI ICON';
+    ui.finish.hidden=!requested||completed;
+    if(completed){setStatus('ĐÃ CÀI ĐẶT THÀNH CÔNG. Mở icon Khám phá lớp 5 trên màn hình.','ready');return}
+    if(installedMode()){ui.install.hidden=true;ui.finish.hidden=true;setStatus('Ứng dụng đã được cài đặt. Hãy mở icon Khám phá lớp 5.','ready');return}
+    if(requested){setStatus('Đã gửi yêu cầu cài đặt. Kiểm tra icon trên màn hình chính.','confirm');return}
+    if(promptEvent&&ready&&!prompting){setStatus('SẴN SÀNG CÀI ĐẶT. Bấm CÀI ICON và xác nhận.','ready');return}
+    if(!ready&&!failed)setStatus('Đang chuẩn bị bộ cài…');
+  }
+  window.addEventListener('beforeinstallprompt',e=>{if(completed||installedMode())return;e.preventDefault();promptEvent=e;render()});
+  window.addEventListener('appinstalled',()=>{completed=true;requested=false;prompting=false;promptEvent=null;render()});
+  async function prepare(){
+    ready=false;failed=false;render();
+    try{
+      const manifestUrl=new URL('manifest.webmanifest?v=4716',location.href);
+      const res=await fetch(manifestUrl,{cache:'no-store'});if(!res.ok)throw Error('MANIFEST_HTTP');
+      const m=await res.json(),start=new URL(m.start_url,manifestUrl),id=new URL(m.id,manifestUrl),scope=new URL(m.scope,manifestUrl);
+      if(start.href!==new URL('index.html',location.href).href||id.href!==start.href||scope.href!==new URL('./',location.href).href||m.display!=='standalone'||m.name!=='Khám phá lớp 5')throw Error('MANIFEST_MISMATCH');
+      if('serviceWorker' in navigator){
+        const reg=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
+        reg.update().catch(()=>{});
+      }
+      ready=true;render();
+      if(!promptEvent&&!installedMode()&&!completed&&!requested){
+        setStatus('Bộ cài đã sẵn sàng. Bấm CÀI ICON để bắt đầu.');
+        clearTimeout(fallbackTimer);
+        fallbackTimer=setTimeout(()=>{if(!promptEvent&&!installedMode()&&!completed&&!requested&&!prompting)setStatus('Bấm CÀI ICON. Nếu không có hộp cài, trình duyệt sẽ cần cài từ menu.');},2500);
+      }
+    }catch{failed=true;render();setStatus('Chưa chuẩn bị được bộ cài. Bấm THỬ LẠI BỘ CÀI.','confirm')}
+  }
+  function showHelp(){
+    ui.help.hidden=false;
+    setStatus('Cài icon từ menu Chrome hoặc Edge. Nếu đã cài, hãy kiểm tra icon hiện có.','confirm');
+  }
+  document.addEventListener('DOMContentLoaded',()=>{
+    const $=id=>document.getElementById(id);
+    ui={status:$('status'),install:$('install'),finish:$('finish'),help:$('help')};
+    $('guide').addEventListener('click',()=>{ui.help.hidden=!ui.help.hidden});
+    ui.finish.addEventListener('click',()=>{requested=false;completed=true;ui.install.hidden=true;ui.finish.hidden=true;setStatus('Đã xác nhận nhìn thấy icon Khám phá lớp 5. Hãy mở icon để học.','ready')});
+    ui.install.addEventListener('click',async()=>{
+      if(failed){prepare();return}if(!ready||prompting||completed||requested)return;
+      if(!promptEvent){showHelp();return}
+      const e=promptEvent;promptEvent=null;prompting=true;render();
+      try{
+        await e.prompt();const choice=await e.userChoice;
+        if(completed)return;
+        if(choice.outcome==='accepted'){requested=true}
+        else{setStatus('Bạn đã hủy cài đặt. Có thể cài lại từ menu trình duyệt.','confirm');ui.help.hidden=false}
+      }catch{showHelp()}finally{prompting=false;render()}
+    });
+    render();
+    if(!completed&&!installedMode())prepare();
+  });
+})();
+</script>
+</head>
+<body>
+<main>
+<img src="icon-kp5-192.png" alt="Icon Khám phá lớp 5" width="106" height="106">
+<h1>KHÁM PHÁ LỚP 5</h1>
+<p class="subtitle">Bộ cài ứng dụng học tập</p>
+<div id="status" class="status" role="status" aria-live="polite">Đang chuẩn bị bộ cài…</div>
+<button id="install" class="primary" type="button" disabled>CÀI ICON</button>
+<button id="finish" class="primary" type="button" hidden>ĐÃ THẤY ICON – KẾT THÚC</button>
+<button id="guide" class="secondary" type="button">Hướng dẫn cài đặt</button>
+<a class="action" href="index.html">MỞ ỨNG DỤNG</a>
+<div id="help" hidden>
+<p><b>Máy tính – Chrome:</b> ⋮ → Truyền, lưu và chia sẻ → Cài đặt trang dưới dạng ứng dụng.</p>
+<p><b>Máy tính – Edge:</b> ⋯ → Ứng dụng → Cài đặt trang web này dưới dạng ứng dụng.</p>
+<p><b>Điện thoại:</b> mở bằng Chrome hoặc Safari, chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính.</p>
+<p>Nếu đã có icon, mở hoặc cập nhật ứng dụng đang cài; không cần xóa dữ liệu.</p>
+</div>
+<div class="version">V4.7.16</div>
+</main>
+</body>
+</html>

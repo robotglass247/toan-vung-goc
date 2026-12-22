@@ -1,0 +1,4202 @@
+[
+  {
+    "unit": 1,
+    "title": "All about me!",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: tên",
+        "options": [
+          "name",
+          "age",
+          "hobby",
+          "address"
+        ],
+        "answer": "name"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: tuổi",
+        "options": [
+          "name",
+          "age",
+          "hobby",
+          "address"
+        ],
+        "answer": "age"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: sở thích",
+        "options": [
+          "name",
+          "age",
+          "hobby",
+          "address"
+        ],
+        "answer": "hobby"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: địa chỉ",
+        "options": [
+          "name",
+          "age",
+          "hobby",
+          "address"
+        ],
+        "answer": "address"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: name",
+        "options": [
+          "tên",
+          "tuổi",
+          "sở thích",
+          "địa chỉ"
+        ],
+        "answer": "tên"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: age",
+        "options": [
+          "tên",
+          "tuổi",
+          "sở thích",
+          "địa chỉ"
+        ],
+        "answer": "tuổi"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: hobby",
+        "options": [
+          "tên",
+          "tuổi",
+          "sở thích",
+          "địa chỉ"
+        ],
+        "answer": "sở thích"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: address",
+        "options": [
+          "tên",
+          "tuổi",
+          "sở thích",
+          "địa chỉ"
+        ],
+        "answer": "địa chỉ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is her name?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "Mai"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How old is she?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "ten"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does she like?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "drawing"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where does she live?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "Ha Noi"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is her name?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "Mai"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How old is she?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "ten"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does she like?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "drawing"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where does she live?",
+        "passage": "My name is Mai. I am ten years old. I like drawing. I live in Ha Noi.",
+        "options": [
+          "Mai",
+          "ten",
+          "drawing",
+          "Ha Noi"
+        ],
+        "answer": "Ha Noi"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: tên",
+        "answer": "name"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: tuổi",
+        "answer": "age"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: sở thích",
+        "answer": "hobby"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: địa chỉ",
+        "answer": "address"
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "title": "Our homes",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nhà",
+        "options": [
+          "house",
+          "flat",
+          "street",
+          "bedroom"
+        ],
+        "answer": "house"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: căn hộ",
+        "options": [
+          "house",
+          "flat",
+          "street",
+          "bedroom"
+        ],
+        "answer": "flat"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đường",
+        "options": [
+          "house",
+          "flat",
+          "street",
+          "bedroom"
+        ],
+        "answer": "street"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: phòng ngủ",
+        "options": [
+          "house",
+          "flat",
+          "street",
+          "bedroom"
+        ],
+        "answer": "bedroom"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: house",
+        "options": [
+          "nhà",
+          "căn hộ",
+          "đường",
+          "phòng ngủ"
+        ],
+        "answer": "nhà"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: flat",
+        "options": [
+          "nhà",
+          "căn hộ",
+          "đường",
+          "phòng ngủ"
+        ],
+        "answer": "căn hộ"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: street",
+        "options": [
+          "nhà",
+          "căn hộ",
+          "đường",
+          "phòng ngủ"
+        ],
+        "answer": "đường"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: bedroom",
+        "options": [
+          "nhà",
+          "căn hộ",
+          "đường",
+          "phòng ngủ"
+        ],
+        "answer": "phòng ngủ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where does Ben live?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "a flat"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Which street?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "Green Street"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is his bedroom like?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "small"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Who does he live with?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "his parents"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where does Ben live?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "a flat"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Which street?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "Green Street"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is his bedroom like?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "small"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Who does he live with?",
+        "passage": "Ben lives in a flat on Green Street. His bedroom is small. He lives with his parents.",
+        "options": [
+          "a flat",
+          "Green Street",
+          "small",
+          "his parents"
+        ],
+        "answer": "his parents"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nhà",
+        "answer": "house"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: căn hộ",
+        "answer": "flat"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đường",
+        "answer": "street"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: phòng ngủ",
+        "answer": "bedroom"
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "title": "My foreign friends",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: Nhật Bản",
+        "options": [
+          "Japan",
+          "Australia",
+          "Thailand",
+          "Malaysia"
+        ],
+        "answer": "Japan"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: Úc",
+        "options": [
+          "Japan",
+          "Australia",
+          "Thailand",
+          "Malaysia"
+        ],
+        "answer": "Australia"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: Thái Lan",
+        "options": [
+          "Japan",
+          "Australia",
+          "Thailand",
+          "Malaysia"
+        ],
+        "answer": "Thailand"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: Malaysia",
+        "options": [
+          "Japan",
+          "Australia",
+          "Thailand",
+          "Malaysia"
+        ],
+        "answer": "Malaysia"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: Japan",
+        "options": [
+          "Nhật Bản",
+          "Úc",
+          "Thái Lan",
+          "Malaysia"
+        ],
+        "answer": "Nhật Bản"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: Australia",
+        "options": [
+          "Nhật Bản",
+          "Úc",
+          "Thái Lan",
+          "Malaysia"
+        ],
+        "answer": "Úc"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: Thailand",
+        "options": [
+          "Nhật Bản",
+          "Úc",
+          "Thái Lan",
+          "Malaysia"
+        ],
+        "answer": "Thái Lan"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: Malaysia",
+        "options": [
+          "Nhật Bản",
+          "Úc",
+          "Thái Lan",
+          "Malaysia"
+        ],
+        "answer": "Malaysia"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is Yuki from?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "Japan"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How old is she?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "ten"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does she like?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "music"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is her friend from?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "Thailand"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is Yuki from?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "Japan"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How old is she?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "ten"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does she like?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "music"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is her friend from?",
+        "passage": "Yuki is from Japan. She is ten. She likes music. Her friend is from Thailand.",
+        "options": [
+          "Japan",
+          "ten",
+          "music",
+          "Thailand"
+        ],
+        "answer": "Thailand"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: Nhật Bản",
+        "answer": "Japan"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: Úc",
+        "answer": "Australia"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: Thái Lan",
+        "answer": "Thailand"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: Malaysia",
+        "answer": "Malaysia"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "title": "Our free-time activities",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đọc sách",
+        "options": [
+          "reading",
+          "swimming",
+          "drawing",
+          "cooking"
+        ],
+        "answer": "reading"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bơi",
+        "options": [
+          "reading",
+          "swimming",
+          "drawing",
+          "cooking"
+        ],
+        "answer": "swimming"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: vẽ",
+        "options": [
+          "reading",
+          "swimming",
+          "drawing",
+          "cooking"
+        ],
+        "answer": "drawing"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nấu ăn",
+        "options": [
+          "reading",
+          "swimming",
+          "drawing",
+          "cooking"
+        ],
+        "answer": "cooking"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: reading",
+        "options": [
+          "đọc sách",
+          "bơi",
+          "vẽ",
+          "nấu ăn"
+        ],
+        "answer": "đọc sách"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: swimming",
+        "options": [
+          "đọc sách",
+          "bơi",
+          "vẽ",
+          "nấu ăn"
+        ],
+        "answer": "bơi"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: drawing",
+        "options": [
+          "đọc sách",
+          "bơi",
+          "vẽ",
+          "nấu ăn"
+        ],
+        "answer": "vẽ"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: cooking",
+        "options": [
+          "đọc sách",
+          "bơi",
+          "vẽ",
+          "nấu ăn"
+        ],
+        "answer": "nấu ăn"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Tom like?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "swimming"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When does he swim?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "Sundays"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does his sister like?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "reading"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What do they play together?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "chess"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Tom like?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "swimming"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When does he swim?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "Sundays"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does his sister like?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "reading"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What do they play together?",
+        "passage": "Tom likes swimming. He swims on Sundays. His sister likes reading. They play chess together.",
+        "options": [
+          "swimming",
+          "Sundays",
+          "reading",
+          "chess"
+        ],
+        "answer": "chess"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đọc sách",
+        "answer": "reading"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bơi",
+        "answer": "swimming"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: vẽ",
+        "answer": "drawing"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nấu ăn",
+        "answer": "cooking"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "title": "My future job",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bác sĩ",
+        "options": [
+          "doctor",
+          "teacher",
+          "pilot",
+          "farmer"
+        ],
+        "answer": "doctor"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: giáo viên",
+        "options": [
+          "doctor",
+          "teacher",
+          "pilot",
+          "farmer"
+        ],
+        "answer": "teacher"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: phi công",
+        "options": [
+          "doctor",
+          "teacher",
+          "pilot",
+          "farmer"
+        ],
+        "answer": "pilot"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nông dân",
+        "options": [
+          "doctor",
+          "teacher",
+          "pilot",
+          "farmer"
+        ],
+        "answer": "farmer"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: doctor",
+        "options": [
+          "bác sĩ",
+          "giáo viên",
+          "phi công",
+          "nông dân"
+        ],
+        "answer": "bác sĩ"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: teacher",
+        "options": [
+          "bác sĩ",
+          "giáo viên",
+          "phi công",
+          "nông dân"
+        ],
+        "answer": "giáo viên"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: pilot",
+        "options": [
+          "bác sĩ",
+          "giáo viên",
+          "phi công",
+          "nông dân"
+        ],
+        "answer": "phi công"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: farmer",
+        "options": [
+          "bác sĩ",
+          "giáo viên",
+          "phi công",
+          "nông dân"
+        ],
+        "answer": "nông dân"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Lan want to be?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "doctor"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does her brother want to be?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "pilot"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Lan like?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "science"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does her brother like?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "planes"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Lan want to be?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "doctor"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does her brother want to be?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "pilot"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Lan like?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "science"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does her brother like?",
+        "passage": "Lan wants to be a doctor. Her brother wants to be a pilot. Lan likes science. Her brother likes planes.",
+        "options": [
+          "doctor",
+          "pilot",
+          "science",
+          "planes"
+        ],
+        "answer": "planes"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bác sĩ",
+        "answer": "doctor"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: giáo viên",
+        "answer": "teacher"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: phi công",
+        "answer": "pilot"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nông dân",
+        "answer": "farmer"
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "title": "Our school rooms",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: thư viện",
+        "options": [
+          "library",
+          "gym",
+          "classroom",
+          "computer room"
+        ],
+        "answer": "library"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nhà thể chất",
+        "options": [
+          "library",
+          "gym",
+          "classroom",
+          "computer room"
+        ],
+        "answer": "gym"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: lớp học",
+        "options": [
+          "library",
+          "gym",
+          "classroom",
+          "computer room"
+        ],
+        "answer": "classroom"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: phòng máy tính",
+        "options": [
+          "library",
+          "gym",
+          "classroom",
+          "computer room"
+        ],
+        "answer": "computer room"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: library",
+        "options": [
+          "thư viện",
+          "nhà thể chất",
+          "lớp học",
+          "phòng máy tính"
+        ],
+        "answer": "thư viện"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: gym",
+        "options": [
+          "thư viện",
+          "nhà thể chất",
+          "lớp học",
+          "phòng máy tính"
+        ],
+        "answer": "nhà thể chất"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: classroom",
+        "options": [
+          "thư viện",
+          "nhà thể chất",
+          "lớp học",
+          "phòng máy tính"
+        ],
+        "answer": "lớp học"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: computer room",
+        "options": [
+          "thư viện",
+          "nhà thể chất",
+          "lớp học",
+          "phòng máy tính"
+        ],
+        "answer": "phòng máy tính"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the library?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "first floor"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is the gym like?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "big"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the computer room?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "upstairs"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where do they read?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "library"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the library?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "first floor"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is the gym like?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "big"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the computer room?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "upstairs"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where do they read?",
+        "passage": "Our library is on the first floor. The gym is big. The computer room is upstairs. We read in the library.",
+        "options": [
+          "first floor",
+          "big",
+          "upstairs",
+          "library"
+        ],
+        "answer": "library"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: thư viện",
+        "answer": "library"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nhà thể chất",
+        "answer": "gym"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: lớp học",
+        "answer": "classroom"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: phòng máy tính",
+        "answer": "computer room"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "title": "Our favourite school activities",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: hát",
+        "options": [
+          "singing",
+          "painting",
+          "reading",
+          "dancing"
+        ],
+        "answer": "singing"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: vẽ tranh",
+        "options": [
+          "singing",
+          "painting",
+          "reading",
+          "dancing"
+        ],
+        "answer": "painting"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đọc sách",
+        "options": [
+          "singing",
+          "painting",
+          "reading",
+          "dancing"
+        ],
+        "answer": "reading"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nhảy múa",
+        "options": [
+          "singing",
+          "painting",
+          "reading",
+          "dancing"
+        ],
+        "answer": "dancing"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: singing",
+        "options": [
+          "hát",
+          "vẽ tranh",
+          "đọc sách",
+          "nhảy múa"
+        ],
+        "answer": "hát"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: painting",
+        "options": [
+          "hát",
+          "vẽ tranh",
+          "đọc sách",
+          "nhảy múa"
+        ],
+        "answer": "vẽ tranh"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: reading",
+        "options": [
+          "hát",
+          "vẽ tranh",
+          "đọc sách",
+          "nhảy múa"
+        ],
+        "answer": "đọc sách"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: dancing",
+        "options": [
+          "hát",
+          "vẽ tranh",
+          "đọc sách",
+          "nhảy múa"
+        ],
+        "answer": "nhảy múa"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Hoa like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "singing"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Nam like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "painting"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When do they read?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "Monday"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does their teacher like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "dancing"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Hoa like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "singing"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Nam like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "painting"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When do they read?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "Monday"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does their teacher like?",
+        "passage": "Hoa likes singing at school. Nam likes painting. They read on Monday. Their teacher likes dancing.",
+        "options": [
+          "singing",
+          "painting",
+          "Monday",
+          "dancing"
+        ],
+        "answer": "dancing"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: hát",
+        "answer": "singing"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: vẽ tranh",
+        "answer": "painting"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đọc sách",
+        "answer": "reading"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nhảy múa",
+        "answer": "dancing"
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "title": "In our classroom",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bàn học",
+        "options": [
+          "desk",
+          "chair",
+          "board",
+          "clock"
+        ],
+        "answer": "desk"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: ghế",
+        "options": [
+          "desk",
+          "chair",
+          "board",
+          "clock"
+        ],
+        "answer": "chair"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bảng",
+        "options": [
+          "desk",
+          "chair",
+          "board",
+          "clock"
+        ],
+        "answer": "board"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đồng hồ",
+        "options": [
+          "desk",
+          "chair",
+          "board",
+          "clock"
+        ],
+        "answer": "clock"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: desk",
+        "options": [
+          "bàn học",
+          "ghế",
+          "bảng",
+          "đồng hồ"
+        ],
+        "answer": "bàn học"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: chair",
+        "options": [
+          "bàn học",
+          "ghế",
+          "bảng",
+          "đồng hồ"
+        ],
+        "answer": "ghế"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: board",
+        "options": [
+          "bàn học",
+          "ghế",
+          "bảng",
+          "đồng hồ"
+        ],
+        "answer": "bảng"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: clock",
+        "options": [
+          "bàn học",
+          "ghế",
+          "bảng",
+          "đồng hồ"
+        ],
+        "answer": "đồng hồ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the clock?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "above the board"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the bag?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "under the desk"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the chair?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "near the window"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where is the book?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "on the desk"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the clock?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "above the board"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the bag?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "under the desk"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the chair?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "near the window"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where is the book?",
+        "passage": "The clock is above the board. My bag is under the desk. The chair is near the window. My book is on the desk.",
+        "options": [
+          "above the board",
+          "under the desk",
+          "near the window",
+          "on the desk"
+        ],
+        "answer": "on the desk"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bàn học",
+        "answer": "desk"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: ghế",
+        "answer": "chair"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bảng",
+        "answer": "board"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đồng hồ",
+        "answer": "clock"
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "title": "Our outdoor activities",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đạp xe",
+        "options": [
+          "cycling",
+          "camping",
+          "fishing",
+          "running"
+        ],
+        "answer": "cycling"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: cắm trại",
+        "options": [
+          "cycling",
+          "camping",
+          "fishing",
+          "running"
+        ],
+        "answer": "camping"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: câu cá",
+        "options": [
+          "cycling",
+          "camping",
+          "fishing",
+          "running"
+        ],
+        "answer": "fishing"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: chạy bộ",
+        "options": [
+          "cycling",
+          "camping",
+          "fishing",
+          "running"
+        ],
+        "answer": "running"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: cycling",
+        "options": [
+          "đạp xe",
+          "cắm trại",
+          "câu cá",
+          "chạy bộ"
+        ],
+        "answer": "đạp xe"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: camping",
+        "options": [
+          "đạp xe",
+          "cắm trại",
+          "câu cá",
+          "chạy bộ"
+        ],
+        "answer": "cắm trại"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: fishing",
+        "options": [
+          "đạp xe",
+          "cắm trại",
+          "câu cá",
+          "chạy bộ"
+        ],
+        "answer": "câu cá"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: running",
+        "options": [
+          "đạp xe",
+          "cắm trại",
+          "câu cá",
+          "chạy bộ"
+        ],
+        "answer": "chạy bộ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did they do on Saturday?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "camping"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Dad do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "fishing"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Mum do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "cycling"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did I do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "running"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did they do on Saturday?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "camping"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Dad do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "fishing"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Mum do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "cycling"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did I do?",
+        "passage": "We went camping on Saturday. Dad went fishing. Mum went cycling. I went running with my brother.",
+        "options": [
+          "camping",
+          "fishing",
+          "cycling",
+          "running"
+        ],
+        "answer": "running"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đạp xe",
+        "answer": "cycling"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: cắm trại",
+        "answer": "camping"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: câu cá",
+        "answer": "fishing"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: chạy bộ",
+        "answer": "running"
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "title": "Our school trip",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bảo tàng",
+        "options": [
+          "museum",
+          "zoo",
+          "park",
+          "bus"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: sở thú",
+        "options": [
+          "museum",
+          "zoo",
+          "park",
+          "bus"
+        ],
+        "answer": "zoo"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: công viên",
+        "options": [
+          "museum",
+          "zoo",
+          "park",
+          "bus"
+        ],
+        "answer": "park"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: xe buýt",
+        "options": [
+          "museum",
+          "zoo",
+          "park",
+          "bus"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: museum",
+        "options": [
+          "bảo tàng",
+          "sở thú",
+          "công viên",
+          "xe buýt"
+        ],
+        "answer": "bảo tàng"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: zoo",
+        "options": [
+          "bảo tàng",
+          "sở thú",
+          "công viên",
+          "xe buýt"
+        ],
+        "answer": "sở thú"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: park",
+        "options": [
+          "bảo tàng",
+          "sở thú",
+          "công viên",
+          "xe buýt"
+        ],
+        "answer": "công viên"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: bus",
+        "options": [
+          "bảo tàng",
+          "sở thú",
+          "công viên",
+          "xe buýt"
+        ],
+        "answer": "xe buýt"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where did the class go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When did they go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "Friday"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How did they go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where did they eat?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "park"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where did the class go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When did they go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "Friday"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How did they go?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where did they eat?",
+        "passage": "Our class visited a museum on Friday. We went by bus. We saw old pictures. We ate lunch in a park.",
+        "options": [
+          "museum",
+          "Friday",
+          "bus",
+          "park"
+        ],
+        "answer": "park"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bảo tàng",
+        "answer": "museum"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: sở thú",
+        "answer": "zoo"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: công viên",
+        "answer": "park"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: xe buýt",
+        "answer": "bus"
+      }
+    ]
+  },
+  {
+    "unit": 11,
+    "title": "Family time",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: mẹ",
+        "options": [
+          "mother",
+          "father",
+          "sister",
+          "brother"
+        ],
+        "answer": "mother"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bố",
+        "options": [
+          "mother",
+          "father",
+          "sister",
+          "brother"
+        ],
+        "answer": "father"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: chị em gái",
+        "options": [
+          "mother",
+          "father",
+          "sister",
+          "brother"
+        ],
+        "answer": "sister"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: anh em trai",
+        "options": [
+          "mother",
+          "father",
+          "sister",
+          "brother"
+        ],
+        "answer": "brother"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: mother",
+        "options": [
+          "mẹ",
+          "bố",
+          "chị em gái",
+          "anh em trai"
+        ],
+        "answer": "mẹ"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: father",
+        "options": [
+          "mẹ",
+          "bố",
+          "chị em gái",
+          "anh em trai"
+        ],
+        "answer": "bố"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: sister",
+        "options": [
+          "mẹ",
+          "bố",
+          "chị em gái",
+          "anh em trai"
+        ],
+        "answer": "chị em gái"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: brother",
+        "options": [
+          "mẹ",
+          "bố",
+          "chị em gái",
+          "anh em trai"
+        ],
+        "answer": "anh em trai"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Mother do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "cooked lunch"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Father do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "washed the car"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Sister do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "read a book"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did Brother do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "played football"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Mother do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "cooked lunch"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Father do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "washed the car"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Sister do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "read a book"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did Brother do?",
+        "passage": "On Sunday my mother cooked lunch. My father washed the car. My sister read a book. My brother played football.",
+        "options": [
+          "cooked lunch",
+          "washed the car",
+          "read a book",
+          "played football"
+        ],
+        "answer": "played football"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: mẹ",
+        "answer": "mother"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bố",
+        "answer": "father"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: chị em gái",
+        "answer": "sister"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: anh em trai",
+        "answer": "brother"
+      }
+    ]
+  },
+  {
+    "unit": 12,
+    "title": "Our Tet holiday",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: hoa",
+        "options": [
+          "flowers",
+          "lucky money",
+          "fireworks",
+          "peach blossoms"
+        ],
+        "answer": "flowers"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: tiền lì xì",
+        "options": [
+          "flowers",
+          "lucky money",
+          "fireworks",
+          "peach blossoms"
+        ],
+        "answer": "lucky money"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: pháo hoa",
+        "options": [
+          "flowers",
+          "lucky money",
+          "fireworks",
+          "peach blossoms"
+        ],
+        "answer": "fireworks"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: hoa đào",
+        "options": [
+          "flowers",
+          "lucky money",
+          "fireworks",
+          "peach blossoms"
+        ],
+        "answer": "peach blossoms"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: flowers",
+        "options": [
+          "hoa",
+          "tiền lì xì",
+          "pháo hoa",
+          "hoa đào"
+        ],
+        "answer": "hoa"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: lucky money",
+        "options": [
+          "hoa",
+          "tiền lì xì",
+          "pháo hoa",
+          "hoa đào"
+        ],
+        "answer": "tiền lì xì"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: fireworks",
+        "options": [
+          "hoa",
+          "tiền lì xì",
+          "pháo hoa",
+          "hoa đào"
+        ],
+        "answer": "pháo hoa"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: peach blossoms",
+        "options": [
+          "hoa",
+          "tiền lì xì",
+          "pháo hoa",
+          "hoa đào"
+        ],
+        "answer": "hoa đào"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What do they decorate?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "house"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What do they buy?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "flowers"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What do children get?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "lucky money"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Who do they visit?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "grandparents"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What do they decorate?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "house"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What do they buy?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "flowers"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What do children get?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "lucky money"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Who do they visit?",
+        "passage": "At Tet we decorate our house. We buy flowers. Children get lucky money. We visit our grandparents.",
+        "options": [
+          "house",
+          "flowers",
+          "lucky money",
+          "grandparents"
+        ],
+        "answer": "grandparents"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: hoa",
+        "answer": "flowers"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: tiền lì xì",
+        "answer": "lucky money"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: pháo hoa",
+        "answer": "fireworks"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: hoa đào",
+        "answer": "peach blossoms"
+      }
+    ]
+  },
+  {
+    "unit": 13,
+    "title": "Our special days",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: sinh nhật",
+        "options": [
+          "birthday",
+          "cake",
+          "present",
+          "party"
+        ],
+        "answer": "birthday"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bánh kem",
+        "options": [
+          "birthday",
+          "cake",
+          "present",
+          "party"
+        ],
+        "answer": "cake"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: quà",
+        "options": [
+          "birthday",
+          "cake",
+          "present",
+          "party"
+        ],
+        "answer": "present"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bữa tiệc",
+        "options": [
+          "birthday",
+          "cake",
+          "present",
+          "party"
+        ],
+        "answer": "party"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: birthday",
+        "options": [
+          "sinh nhật",
+          "bánh kem",
+          "quà",
+          "bữa tiệc"
+        ],
+        "answer": "sinh nhật"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: cake",
+        "options": [
+          "sinh nhật",
+          "bánh kem",
+          "quà",
+          "bữa tiệc"
+        ],
+        "answer": "bánh kem"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: present",
+        "options": [
+          "sinh nhật",
+          "bánh kem",
+          "quà",
+          "bữa tiệc"
+        ],
+        "answer": "quà"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: party",
+        "options": [
+          "sinh nhật",
+          "bánh kem",
+          "quà",
+          "bữa tiệc"
+        ],
+        "answer": "bữa tiệc"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When is the party?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "Sunday"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What kind of cake?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "chocolate cake"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What present does she get?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "a book"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What do they do together?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "sing"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When is the party?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "Sunday"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What kind of cake?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "chocolate cake"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What present does she get?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "a book"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What do they do together?",
+        "passage": "Mai has a birthday party on Sunday. She has a chocolate cake. Her friend gives her a book. They sing together.",
+        "options": [
+          "Sunday",
+          "chocolate cake",
+          "a book",
+          "sing"
+        ],
+        "answer": "sing"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: sinh nhật",
+        "answer": "birthday"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bánh kem",
+        "answer": "cake"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: quà",
+        "answer": "present"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bữa tiệc",
+        "answer": "party"
+      }
+    ]
+  },
+  {
+    "unit": 14,
+    "title": "Staying healthy",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: tập thể dục",
+        "options": [
+          "exercise",
+          "water",
+          "vegetables",
+          "sleep"
+        ],
+        "answer": "exercise"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nước",
+        "options": [
+          "exercise",
+          "water",
+          "vegetables",
+          "sleep"
+        ],
+        "answer": "water"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: rau",
+        "options": [
+          "exercise",
+          "water",
+          "vegetables",
+          "sleep"
+        ],
+        "answer": "vegetables"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: ngủ",
+        "options": [
+          "exercise",
+          "water",
+          "vegetables",
+          "sleep"
+        ],
+        "answer": "sleep"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: exercise",
+        "options": [
+          "tập thể dục",
+          "nước",
+          "rau",
+          "ngủ"
+        ],
+        "answer": "tập thể dục"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: water",
+        "options": [
+          "tập thể dục",
+          "nước",
+          "rau",
+          "ngủ"
+        ],
+        "answer": "nước"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: vegetables",
+        "options": [
+          "tập thể dục",
+          "nước",
+          "rau",
+          "ngủ"
+        ],
+        "answer": "rau"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: sleep",
+        "options": [
+          "tập thể dục",
+          "nước",
+          "rau",
+          "ngủ"
+        ],
+        "answer": "ngủ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Nam drink?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "water"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does he eat at lunch?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "vegetables"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When does he exercise?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "after school"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "When does he sleep?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "nine"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Nam drink?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "water"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does he eat at lunch?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "vegetables"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When does he exercise?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "after school"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "When does he sleep?",
+        "passage": "Nam drinks water every morning. He eats vegetables at lunch. He exercises after school. He sleeps at nine.",
+        "options": [
+          "water",
+          "vegetables",
+          "after school",
+          "nine"
+        ],
+        "answer": "nine"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: tập thể dục",
+        "answer": "exercise"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nước",
+        "answer": "water"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: rau",
+        "answer": "vegetables"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: ngủ",
+        "answer": "sleep"
+      }
+    ]
+  },
+  {
+    "unit": 15,
+    "title": "Our health",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đau đầu",
+        "options": [
+          "headache",
+          "toothache",
+          "fever",
+          "cough"
+        ],
+        "answer": "headache"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đau răng",
+        "options": [
+          "headache",
+          "toothache",
+          "fever",
+          "cough"
+        ],
+        "answer": "toothache"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: sốt",
+        "options": [
+          "headache",
+          "toothache",
+          "fever",
+          "cough"
+        ],
+        "answer": "fever"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: ho",
+        "options": [
+          "headache",
+          "toothache",
+          "fever",
+          "cough"
+        ],
+        "answer": "cough"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: headache",
+        "options": [
+          "đau đầu",
+          "đau răng",
+          "sốt",
+          "ho"
+        ],
+        "answer": "đau đầu"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: toothache",
+        "options": [
+          "đau đầu",
+          "đau răng",
+          "sốt",
+          "ho"
+        ],
+        "answer": "đau răng"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: fever",
+        "options": [
+          "đau đầu",
+          "đau răng",
+          "sốt",
+          "ho"
+        ],
+        "answer": "sốt"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: cough",
+        "options": [
+          "đau đầu",
+          "đau răng",
+          "sốt",
+          "ho"
+        ],
+        "answer": "ho"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is wrong with Lucy?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "toothache"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Who does she visit?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "dentist"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is wrong with Ben?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "fever"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where does Ben stay?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "home"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is wrong with Lucy?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "toothache"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Who does she visit?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "dentist"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is wrong with Ben?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "fever"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where does Ben stay?",
+        "passage": "Lucy has a toothache. She visits the dentist. Ben has a fever. He stays at home.",
+        "options": [
+          "toothache",
+          "dentist",
+          "fever",
+          "home"
+        ],
+        "answer": "home"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đau đầu",
+        "answer": "headache"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đau răng",
+        "answer": "toothache"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: sốt",
+        "answer": "fever"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: ho",
+        "answer": "cough"
+      }
+    ]
+  },
+  {
+    "unit": 16,
+    "title": "Seasons and the weather",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: mùa xuân",
+        "options": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "answer": "spring"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: mùa hè",
+        "options": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "answer": "summer"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: mùa thu",
+        "options": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "answer": "autumn"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: mùa đông",
+        "options": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "answer": "winter"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: spring",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "mùa thu",
+          "mùa đông"
+        ],
+        "answer": "mùa xuân"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: summer",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "mùa thu",
+          "mùa đông"
+        ],
+        "answer": "mùa hè"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: autumn",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "mùa thu",
+          "mùa đông"
+        ],
+        "answer": "mùa thu"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: winter",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "mùa thu",
+          "mùa đông"
+        ],
+        "answer": "mùa đông"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is summer like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "hot"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What is winter like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "cold"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Which season does Mai like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "spring"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does she like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "flowers"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is summer like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "hot"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What is winter like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "cold"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Which season does Mai like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "spring"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does she like?",
+        "passage": "It is hot in summer. It is cold in winter. Mai likes spring. She likes flowers.",
+        "options": [
+          "hot",
+          "cold",
+          "spring",
+          "flowers"
+        ],
+        "answer": "flowers"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: mùa xuân",
+        "answer": "spring"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: mùa hè",
+        "answer": "summer"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: mùa thu",
+        "answer": "autumn"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: mùa đông",
+        "answer": "winter"
+      }
+    ]
+  },
+  {
+    "unit": 17,
+    "title": "Stories for children",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: vua",
+        "options": [
+          "king",
+          "queen",
+          "fox",
+          "rabbit"
+        ],
+        "answer": "king"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: nữ hoàng",
+        "options": [
+          "king",
+          "queen",
+          "fox",
+          "rabbit"
+        ],
+        "answer": "queen"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: cáo",
+        "options": [
+          "king",
+          "queen",
+          "fox",
+          "rabbit"
+        ],
+        "answer": "fox"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: thỏ",
+        "options": [
+          "king",
+          "queen",
+          "fox",
+          "rabbit"
+        ],
+        "answer": "rabbit"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: king",
+        "options": [
+          "vua",
+          "nữ hoàng",
+          "cáo",
+          "thỏ"
+        ],
+        "answer": "vua"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: queen",
+        "options": [
+          "vua",
+          "nữ hoàng",
+          "cáo",
+          "thỏ"
+        ],
+        "answer": "nữ hoàng"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: fox",
+        "options": [
+          "vua",
+          "nữ hoàng",
+          "cáo",
+          "thỏ"
+        ],
+        "answer": "cáo"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: rabbit",
+        "options": [
+          "vua",
+          "nữ hoàng",
+          "cáo",
+          "thỏ"
+        ],
+        "answer": "thỏ"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where does the rabbit live?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "forest"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Who sees it?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "fox"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does the rabbit do?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "runs away"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where does it hide?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "under a tree"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where does the rabbit live?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "forest"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Who sees it?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "fox"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does the rabbit do?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "runs away"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where does it hide?",
+        "passage": "A rabbit lives in a forest. A fox sees the rabbit. The rabbit runs away. It hides under a tree.",
+        "options": [
+          "forest",
+          "fox",
+          "runs away",
+          "under a tree"
+        ],
+        "answer": "under a tree"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: vua",
+        "answer": "king"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: nữ hoàng",
+        "answer": "queen"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: cáo",
+        "answer": "fox"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: thỏ",
+        "answer": "rabbit"
+      }
+    ]
+  },
+  {
+    "unit": 18,
+    "title": "Means of transport",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: xe buýt",
+        "options": [
+          "bus",
+          "train",
+          "plane",
+          "bicycle"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: tàu hỏa",
+        "options": [
+          "bus",
+          "train",
+          "plane",
+          "bicycle"
+        ],
+        "answer": "train"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: máy bay",
+        "options": [
+          "bus",
+          "train",
+          "plane",
+          "bicycle"
+        ],
+        "answer": "plane"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: xe đạp",
+        "options": [
+          "bus",
+          "train",
+          "plane",
+          "bicycle"
+        ],
+        "answer": "bicycle"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: bus",
+        "options": [
+          "xe buýt",
+          "tàu hỏa",
+          "máy bay",
+          "xe đạp"
+        ],
+        "answer": "xe buýt"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: train",
+        "options": [
+          "xe buýt",
+          "tàu hỏa",
+          "máy bay",
+          "xe đạp"
+        ],
+        "answer": "tàu hỏa"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: plane",
+        "options": [
+          "xe buýt",
+          "tàu hỏa",
+          "máy bay",
+          "xe đạp"
+        ],
+        "answer": "máy bay"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: bicycle",
+        "options": [
+          "xe buýt",
+          "tàu hỏa",
+          "máy bay",
+          "xe đạp"
+        ],
+        "answer": "xe đạp"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How do we go to school?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How does Dad go to work?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "train"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What does Mum ride?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "bicycle"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "How do we travel in summer?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "plane"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How do we go to school?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "bus"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How does Dad go to work?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "train"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What does Mum ride?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "bicycle"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "How do we travel in summer?",
+        "passage": "We go to school by bus. Dad goes to work by train. Mum rides a bicycle. We travel by plane in summer.",
+        "options": [
+          "bus",
+          "train",
+          "bicycle",
+          "plane"
+        ],
+        "answer": "plane"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: xe buýt",
+        "answer": "bus"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: tàu hỏa",
+        "answer": "train"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: máy bay",
+        "answer": "plane"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: xe đạp",
+        "answer": "bicycle"
+      }
+    ]
+  },
+  {
+    "unit": 19,
+    "title": "Places of interest",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bãi biển",
+        "options": [
+          "beach",
+          "mountain",
+          "museum",
+          "temple"
+        ],
+        "answer": "beach"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: núi",
+        "options": [
+          "beach",
+          "mountain",
+          "museum",
+          "temple"
+        ],
+        "answer": "mountain"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bảo tàng",
+        "options": [
+          "beach",
+          "mountain",
+          "museum",
+          "temple"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: đền",
+        "options": [
+          "beach",
+          "mountain",
+          "museum",
+          "temple"
+        ],
+        "answer": "temple"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: beach",
+        "options": [
+          "bãi biển",
+          "núi",
+          "bảo tàng",
+          "đền"
+        ],
+        "answer": "bãi biển"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: mountain",
+        "options": [
+          "bãi biển",
+          "núi",
+          "bảo tàng",
+          "đền"
+        ],
+        "answer": "núi"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: museum",
+        "options": [
+          "bãi biển",
+          "núi",
+          "bảo tàng",
+          "đền"
+        ],
+        "answer": "bảo tàng"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: temple",
+        "options": [
+          "bãi biển",
+          "núi",
+          "bảo tàng",
+          "đền"
+        ],
+        "answer": "đền"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where did they go on Monday?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "temple"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where did they go on Tuesday?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "What did they see?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "mountain"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where did they play?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "beach"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where did they go on Monday?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "temple"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where did they go on Tuesday?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "museum"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "What did they see?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "mountain"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where did they play?",
+        "passage": "We visited a temple on Monday. On Tuesday we went to a museum. We saw a mountain. We played at the beach.",
+        "options": [
+          "temple",
+          "museum",
+          "mountain",
+          "beach"
+        ],
+        "answer": "beach"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bãi biển",
+        "answer": "beach"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: núi",
+        "answer": "mountain"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bảo tàng",
+        "answer": "museum"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: đền",
+        "answer": "temple"
+      }
+    ]
+  },
+  {
+    "unit": 20,
+    "title": "Our summer holidays",
+    "questions": [
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: kỳ nghỉ",
+        "options": [
+          "holiday",
+          "hotel",
+          "swimming",
+          "trip"
+        ],
+        "answer": "holiday"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: khách sạn",
+        "options": [
+          "holiday",
+          "hotel",
+          "swimming",
+          "trip"
+        ],
+        "answer": "hotel"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: bơi",
+        "options": [
+          "holiday",
+          "hotel",
+          "swimming",
+          "trip"
+        ],
+        "answer": "swimming"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the English word for: chuyến đi",
+        "options": [
+          "holiday",
+          "hotel",
+          "swimming",
+          "trip"
+        ],
+        "answer": "trip"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: holiday",
+        "options": [
+          "kỳ nghỉ",
+          "khách sạn",
+          "bơi",
+          "chuyến đi"
+        ],
+        "answer": "kỳ nghỉ"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: hotel",
+        "options": [
+          "kỳ nghỉ",
+          "khách sạn",
+          "bơi",
+          "chuyến đi"
+        ],
+        "answer": "khách sạn"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: swimming",
+        "options": [
+          "kỳ nghỉ",
+          "khách sạn",
+          "bơi",
+          "chuyến đi"
+        ],
+        "answer": "bơi"
+      },
+      {
+        "skill": "Từ vựng",
+        "q": "Choose the Vietnamese meaning of: trip",
+        "options": [
+          "kỳ nghỉ",
+          "khách sạn",
+          "bơi",
+          "chuyến đi"
+        ],
+        "answer": "chuyến đi"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where will they visit?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "Da Nang"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where will they stay?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "hotel"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Where will they swim?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "sea"
+      },
+      {
+        "skill": "Đọc hiểu",
+        "q": "Who will go with them?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "cousins"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where will they visit?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "Da Nang"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where will they stay?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "hotel"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Where will they swim?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "sea"
+      },
+      {
+        "skill": "Nghe hiểu",
+        "q": "Who will go with them?",
+        "passage": "Next summer we will visit Da Nang. We will stay in a hotel. We will swim in the sea. We will go with our cousins.",
+        "options": [
+          "Da Nang",
+          "hotel",
+          "sea",
+          "cousins"
+        ],
+        "answer": "cousins"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: kỳ nghỉ",
+        "answer": "holiday"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: khách sạn",
+        "answer": "hotel"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: bơi",
+        "answer": "swimming"
+      },
+      {
+        "skill": "Viết từ",
+        "q": "Write the English word: chuyến đi",
+        "answer": "trip"
+      }
+    ]
+  }
+]

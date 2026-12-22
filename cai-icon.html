@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1c69c5">
 <meta name="application-name" content="Khám phá lớp 5">
 <meta name="apple-mobile-web-app-title" content="Khám phá lớp 5">
-<link rel="manifest" href="manifest.webmanifest?v=4719">
+<link rel="manifest" href="manifest.webmanifest?v=4720">
 <link rel="icon" href="icon-kp5-32.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-kp5-192.png">
 <title>Cài icon – Khám phá lớp 5</title>
@@ -53,7 +53,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #f2a83c;outline-offset:2p
   async function prepare(){
     ready=false;failed=false;render();
     try{
-      const manifestUrl=new URL('manifest.webmanifest?v=4719',location.href);
+      const manifestUrl=new URL('manifest.webmanifest?v=4720',location.href);
       const res=await fetch(manifestUrl,{cache:'no-store'});if(!res.ok)throw Error('MANIFEST_HTTP');
       const m=await res.json(),start=new URL(m.start_url,manifestUrl),id=new URL(m.id,manifestUrl),scope=new URL(m.scope,manifestUrl);
       if(start.href!==new URL('index.html',location.href).href||id.href!==start.href||scope.href!==new URL('./',location.href).href||m.display!=='standalone'||m.name!=='Khám phá lớp 5')throw Error('MANIFEST_MISMATCH');
@@ -111,7 +111,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #f2a83c;outline-offset:2p
 <p><b>Điện thoại:</b> mở bằng Chrome hoặc Safari, chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính.</p>
 <p>Nếu đã có icon, mở hoặc cập nhật ứng dụng đang cài; không cần xóa dữ liệu.</p>
 </div>
-<div class="version">V4.7.19</div>
+<div class="version">V4.7.20</div>
 </main>
 </body>
 </html>

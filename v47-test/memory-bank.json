@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "science48",
+    "subject": "Khoa học",
+    "title": "Bài 9 – Năng lượng mặt trời, gió, nước chảy",
+    "prompt": "Câu 6. Viết vào bảng những lợi ích của năng lượng gió và năng lượng nước chảy.\nCâu 6a. Nêu những lợi ích của năng lượng gió.",
+    "answer": "Làm thuyền buồm di chuyển, quay tua-bin phát điện, làm khô đồ vật, thông thoáng."
+  },
+  {
+    "id": "science49",
+    "subject": "Khoa học",
+    "title": "Bài 9 – Năng lượng mặt trời, gió, nước chảy",
+    "prompt": "Câu 6. Viết vào bảng những lợi ích của năng lượng gió và năng lượng nước chảy.\nCâu 6b. Nêu những lợi ích của năng lượng nước chảy.",
+    "answer": "Quay bánh xe nước đưa nước lên cao, quay tua-bin để phát điện."
+  },
+  {
+    "id": "science50",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 1. Phủ rơm rạ dưới gốc cây trồng",
+    "prompt": "Câu 1. Trong hoạt động sản xuất nông nghiệp, người nông dân sử dụng rơm rạ phủ dưới gốc cây trồng. Hãy cho biết ý nghĩa của việc làm này.\na) Phủ rơm rạ dưới gốc cây có tác dụng gì đối với độ che phủ và lượng nước trong đất?",
+    "answer": "Tăng độ che phủ, giữ nước và giữ ẩm cho đất."
+  },
+  {
+    "id": "science51",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 1. Phủ rơm rạ dưới gốc cây trồng",
+    "prompt": "Câu 1. Trong hoạt động sản xuất nông nghiệp, người nông dân sử dụng rơm rạ phủ dưới gốc cây trồng. Hãy cho biết ý nghĩa của việc làm này.\nb) Khi rơm rạ phân hủy, đất được bổ sung chất gì?",
+    "answer": "Bổ sung mùn cho đất."
+  },
+  {
+    "id": "science52",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 2. Trồng cây gây rừng và phủ xanh đất trống, đồi trọc",
+    "prompt": "Câu 2: Vì sao cần phải trồng cây gây rừng và phủ xanh đất trống, đồi trọc?\na) Tán cây giúp hạn chế nước mưa tác động lên mặt đất như thế nào?",
+    "answer": "Tán cây che chắn, giúp nước mưa không xối thẳng xuống mặt đất."
+  },
+  {
+    "id": "science53",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 2. Trồng cây gây rừng và phủ xanh đất trống, đồi trọc",
+    "prompt": "Câu 2: Vì sao cần phải trồng cây gây rừng và phủ xanh đất trống, đồi trọc?\nb) Rừng giúp giữ nước và hạn chế dòng nước chảy như thế nào?",
+    "answer": "Giữ nước trong đất, hạn chế dòng nước chảy trên bề mặt, giảm xói mòn."
+  },
+  {
+    "id": "science54",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 2. Trồng cây gây rừng và phủ xanh đất trống, đồi trọc",
+    "prompt": "Câu 2: Vì sao cần phải trồng cây gây rừng và phủ xanh đất trống, đồi trọc?\nc) Xói mòn gây những tác hại gì cho đất và sinh vật?",
+    "answer": "Mất đất, cuốn trôi dưỡng chất, phá hủy kết cấu; đất cằn cỗi, khó gieo trồng, ảnh hưởng thực vật, động vật và con người."
+  },
+  {
+    "id": "science55",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 3. Nâng cao nhận thức về an toàn điện",
+    "prompt": "Câu 3: Đề xuất một số cách để nâng cao nhận thức của mọi người về an toàn điện.\na) Có thể tổ chức hoạt động tuyên truyền nào để mọi người hiểu về an toàn điện?",
+    "answer": "Tổ chức buổi tuyên truyền, phát tờ rơi về an toàn điện."
+  },
+  {
+    "id": "science56",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 3. Nâng cao nhận thức về an toàn điện",
+    "prompt": "Câu 3: Đề xuất một số cách để nâng cao nhận thức của mọi người về an toàn điện.\nb) Có thể tổ chức hoạt động trao đổi, thảo luận nào?",
+    "answer": "Tổ chức các buổi thảo luận về sử dụng điện an toàn."
+  },
+  {
+    "id": "science57",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 4. Bảng cảnh báo an toàn điện",
+    "prompt": "a) Bảng cảnh báo an toàn khi sử dụng điện ở nhà và ở trường nhắc mọi người điều gì?",
+    "answer": "Nhắc mọi người tuân thủ những quy tắc an toàn khi sử dụng điện."
+  },
+  {
+    "id": "science58",
+    "subject": "Khoa học",
+    "title": "Tự luận – Câu 4. Bảng cảnh báo an toàn điện",
+    "prompt": "b) Việc đặt bảng cảnh báo giúp giảm nguy cơ gì?",
+    "answer": "Giảm nguy cơ xảy ra tai nạn điện."
+  },
+  {
+    "id": "history19",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 2. Nhà nước Văn Lang",
+    "prompt": "Câu 2: Bộ máy quản lí nhà nước đầu tiên của nước ta ở thời kì nhà nước Văn Lang được bố trí như thế nào? Kể tên một số di tích lịch sử liên quan đến thời Văn Lang - Âu Lạc.\na) Nhà nước Văn Lang được chia thành bao nhiêu bộ?",
+    "answer": "15 bộ."
+  },
+  {
+    "id": "history20",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 2. Nhà nước Văn Lang",
+    "prompt": "Câu 2: Bộ máy quản lí nhà nước đầu tiên của nước ta ở thời kì nhà nước Văn Lang được bố trí như thế nào? Kể tên một số di tích lịch sử liên quan đến thời Văn Lang - Âu Lạc.\nb) Ai đứng đầu nhà nước Văn Lang?",
+    "answer": "Hùng Vương."
+  },
+  {
+    "id": "history21",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 2. Nhà nước Văn Lang",
+    "prompt": "Câu 2: Bộ máy quản lí nhà nước đầu tiên của nước ta ở thời kì nhà nước Văn Lang được bố trí như thế nào? Kể tên một số di tích lịch sử liên quan đến thời Văn Lang - Âu Lạc.\nc) Có bao nhiêu đời vua Hùng và hình thức truyền ngôi như thế nào theo đề cương?",
+    "answer": "18 đời vua; cha truyền con nối."
+  },
+  {
+    "id": "history22",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 2. Nhà nước Văn Lang",
+    "prompt": "Câu 2: Bộ máy quản lí nhà nước đầu tiên của nước ta ở thời kì nhà nước Văn Lang được bố trí như thế nào? Kể tên một số di tích lịch sử liên quan đến thời Văn Lang - Âu Lạc.\nd) Kể tên di tích liên quan đến thời Văn Lang và địa điểm của di tích.",
+    "answer": "Đền Hùng (Phú Thọ)."
+  },
+  {
+    "id": "history23",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 2. Nhà nước Văn Lang",
+    "prompt": "Câu 2: Bộ máy quản lí nhà nước đầu tiên của nước ta ở thời kì nhà nước Văn Lang được bố trí như thế nào? Kể tên một số di tích lịch sử liên quan đến thời Văn Lang - Âu Lạc.\ne) Kể tên di tích liên quan đến thời Âu Lạc và địa điểm của di tích.",
+    "answer": "Đền Cổ Loa (Đông Anh, Hà Nội)."
+  },
+  {
+    "id": "history24",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 4. Ý nghĩa việc định đô ở Thăng Long",
+    "prompt": "Câu 4: Theo em, việc định đô ở Thăng Long có ý nghĩa như thế nào đối với đất nước ta?\na) Việc định đô ở Thăng Long khẳng định điều gì về đất nước ta?",
+    "answer": "Khẳng định sự lớn mạnh của đất nước, bước sang thời kì độc lập và phát triển lâu dài."
+  },
+  {
+    "id": "history25",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 4. Ý nghĩa việc định đô ở Thăng Long",
+    "prompt": "Câu 4: Theo em, việc định đô ở Thăng Long có ý nghĩa như thế nào đối với đất nước ta?\nb) Vị trí Thăng Long tạo thuận lợi cho phát triển những mặt nào? Vì sao?",
+    "answer": "Kinh tế, văn hóa, chính trị phát triển vì vị trí trung tâm, giao thông thuận lợi."
+  },
+  {
+    "id": "history26",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 4. Ý nghĩa việc định đô ở Thăng Long",
+    "prompt": "Câu 4: Theo em, việc định đô ở Thăng Long có ý nghĩa như thế nào đối với đất nước ta?\nc) Việc chọn vùng đất rộng rãi, đông dân, phì nhiêu làm kinh đô thể hiện điều gì ở Lý Công Uẩn?",
+    "answer": "Thể hiện tầm nhìn xa của Lý Công Uẩn."
+  },
+  {
+    "id": "history27",
+    "subject": "Lịch sử",
+    "title": "Tự luận – Câu 4. Ý nghĩa việc định đô ở Thăng Long",
+    "prompt": "Câu 4: Theo em, việc định đô ở Thăng Long có ý nghĩa như thế nào đối với đất nước ta?\nd) Việc định đô ở Thăng Long giúp quản lí và giao lưu giữa các vùng như thế nào?",
+    "answer": "Gắn kết các vùng, giúp quản lí và giao lưu giữa các miền thuận lợi hơn."
+  },
+  {
+    "id": "geo9",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 1. Vì sao dân cư tập trung đông ở đồng bằng?",
+    "prompt": "Câu 1: Giải thích vì sao dân cư tập trung đông ở đồng bằng.\na) Địa hình đồng bằng có đặc điểm gì, thuận lợi cho việc xây dựng ra sao?",
+    "answer": "Địa hình bằng phẳng, thuận lợi cho xây dựng nhà cửa, trường học, đường sá."
+  },
+  {
+    "id": "geo10",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 1. Vì sao dân cư tập trung đông ở đồng bằng?",
+    "prompt": "Câu 1: Giải thích vì sao dân cư tập trung đông ở đồng bằng.\nb) Đất đai đồng bằng có đặc điểm gì, phù hợp với hoạt động sản xuất nào?",
+    "answer": "Đất đai màu mỡ, thích hợp trồng lúa và nhiều loại cây trồng."
+  },
+  {
+    "id": "geo11",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 1. Vì sao dân cư tập trung đông ở đồng bằng?",
+    "prompt": "Câu 1: Giải thích vì sao dân cư tập trung đông ở đồng bằng.\nc) Vì sao nguồn nước ở đồng bằng dồi dào? Kể tên một số hệ thống sông lớn.",
+    "answer": "Có hệ thống sông ngòi lớn như sông Hồng, sông Cửu Long."
+  },
+  {
+    "id": "geo12",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 1. Vì sao dân cư tập trung đông ở đồng bằng?",
+    "prompt": "Câu 1: Giải thích vì sao dân cư tập trung đông ở đồng bằng.\nd) Giao thông ở đồng bằng thuận lợi như thế nào?",
+    "answer": "Dễ đi lại, giao lưu, buôn bán với các vùng khác."
+  },
+  {
+    "id": "geo13",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 1. Vì sao dân cư tập trung đông ở đồng bằng?",
+    "prompt": "Câu 1: Giải thích vì sao dân cư tập trung đông ở đồng bằng.\ne) Ở đồng bằng tập trung những cơ sở kinh tế và đô thị nào?",
+    "answer": "Nhiều khu công nghiệp, dịch vụ và đô thị."
+  },
+  {
+    "id": "geo14",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 3. Quốc kì Việt Nam",
+    "prompt": "Câu 3: Mô tả Quốc kì nước Cộng hoà xã hội chủ nghĩa Việt Nam\na) Quốc kì Việt Nam có hình gì? Chiều rộng bằng bao nhiêu chiều dài?",
+    "answer": "Hình chữ nhật, chiều rộng bằng 2/3 chiều dài."
+  },
+  {
+    "id": "geo15",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 3. Quốc kì Việt Nam",
+    "prompt": "Câu 3: Mô tả Quốc kì nước Cộng hoà xã hội chủ nghĩa Việt Nam\nb) Quốc kì có nền màu gì? Ở giữa có hình gì, màu gì?",
+    "answer": "Nền đỏ, ở giữa có ngôi sao vàng năm cánh."
+  },
+  {
+    "id": "geo16",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 3. Quốc kì Việt Nam",
+    "prompt": "Câu 3: Mô tả Quốc kì nước Cộng hoà xã hội chủ nghĩa Việt Nam\nc) Theo đề cương, màu đỏ và màu vàng tượng trưng cho điều gì?",
+    "answer": "Nền đỏ tượng trưng cho cách mạng, màu vàng tượng trưng cho dân tộc Việt Nam."
+  },
+  {
+    "id": "geo17",
+    "subject": "Địa lí",
+    "title": "Tự luận – Câu 3. Quốc kì Việt Nam",
+    "prompt": "Câu 3: Mô tả Quốc kì nước Cộng hoà xã hội chủ nghĩa Việt Nam\nd) Theo đề cương, năm cánh sao tượng trưng cho những tầng lớp nào?",
+    "answer": "Trí thức, nông dân, công nhân, thương nhân, binh sĩ cùng đoàn kết trong đại gia đình dân tộc Việt Nam."
+  },
+  {
+    "id": "tech11",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 1. Công nghệ có làm con người trở nên lười biếng?",
+    "prompt": "Câu 1. Em có đồng ý với quan điểm cho rằng công nghệ làm cho con người trở nên lười biếng hơn không? Vì sao?\na) Em có đồng ý rằng công nghệ tự nó làm con người trở nên lười biếng không? Vì sao?",
+    "answer": "Không nhất thiết. Cách con người sử dụng công nghệ mới là yếu tố quyết định."
+  },
+  {
+    "id": "tech12",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 1. Công nghệ có làm con người trở nên lười biếng?",
+    "prompt": "Câu 1. Em có đồng ý với quan điểm cho rằng công nghệ làm cho con người trở nên lười biếng hơn không? Vì sao?\nb) Hãy nêu ví dụ về cách sử dụng công nghệ thiếu hợp lí.",
+    "answer": "Chỉ lướt web, chơi game, xem phim mà không tham gia các hoạt động thể chất hoặc trí tuệ khác."
+  },
+  {
+    "id": "tech13",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 1. Công nghệ có làm con người trở nên lười biếng?",
+    "prompt": "Câu 1. Em có đồng ý với quan điểm cho rằng công nghệ làm cho con người trở nên lười biếng hơn không? Vì sao?\nc) Sử dụng công nghệ như vậy có thể ảnh hưởng tới những mặt nào?",
+    "answer": "Ảnh hưởng tới sức khỏe và khả năng sáng tạo."
+  },
+  {
+    "id": "tech14",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 2. Hạn chế tác động tiêu cực của công nghệ",
+    "prompt": "Câu 2. Theo em, chúng ta cần làm gì để hạn chế những tác động tiêu cực của công nghệ đối với cuộc sống?\na) Cần sử dụng công nghệ kĩ thuật số như thế nào về mục đích, trách nhiệm và cách ứng xử?",
+    "answer": "Sử dụng hiệu quả, đúng mục đích, có trách nhiệm, không vi phạm pháp luật, ứng xử lành mạnh, có văn hóa."
+  },
+  {
+    "id": "tech15",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 2. Hạn chế tác động tiêu cực của công nghệ",
+    "prompt": "Câu 2. Theo em, chúng ta cần làm gì để hạn chế những tác động tiêu cực của công nghệ đối với cuộc sống?\nb) Em cần quản lí thời gian sử dụng thiết bị điện tử như thế nào?",
+    "answer": "Đặt thời gian hợp lí, tránh lạm dụng."
+  },
+  {
+    "id": "tech16",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 2. Hạn chế tác động tiêu cực của công nghệ",
+    "prompt": "Câu 2. Theo em, chúng ta cần làm gì để hạn chế những tác động tiêu cực của công nghệ đối với cuộc sống?\nc) Em nên làm gì khi tìm và tiếp nhận thông tin trên mạng?",
+    "answer": "Học cách sử dụng công nghệ hiệu quả, chọn lọc thông tin."
+  },
+  {
+    "id": "tech17",
+    "subject": "Công nghệ",
+    "title": "Tự luận – Câu 2. Hạn chế tác động tiêu cực của công nghệ",
+    "prompt": "Câu 2. Theo em, chúng ta cần làm gì để hạn chế những tác động tiêu cực của công nghệ đối với cuộc sống?\nd) Cần nhận biết những nguy hiểm nào trên mạng và bảo vệ điều gì?",
+    "answer": "Nhận biết tin giả, lừa đảo; bảo vệ thông tin cá nhân."
+  },
+  {
+    "id": "en1-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the English word for: tên",
+    "answer": "name"
+  },
+  {
+    "id": "en1-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the English word for: tuổi",
+    "answer": "age"
+  },
+  {
+    "id": "en1-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the English word for: sở thích",
+    "answer": "hobby"
+  },
+  {
+    "id": "en1-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the English word for: địa chỉ",
+    "answer": "address"
+  },
+  {
+    "id": "en1-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the Vietnamese meaning of: name",
+    "answer": "tên"
+  },
+  {
+    "id": "en1-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the Vietnamese meaning of: age",
+    "answer": "tuổi"
+  },
+  {
+    "id": "en1-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the Vietnamese meaning of: hobby",
+    "answer": "sở thích"
+  },
+  {
+    "id": "en1-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 1 – All about me!",
+    "prompt": "Choose the Vietnamese meaning of: address",
+    "answer": "địa chỉ"
+  },
+  {
+    "id": "en2-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the English word for: nhà",
+    "answer": "house"
+  },
+  {
+    "id": "en2-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the English word for: căn hộ",
+    "answer": "flat"
+  },
+  {
+    "id": "en2-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the English word for: đường",
+    "answer": "street"
+  },
+  {
+    "id": "en2-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the English word for: phòng ngủ",
+    "answer": "bedroom"
+  },
+  {
+    "id": "en2-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the Vietnamese meaning of: house",
+    "answer": "nhà"
+  },
+  {
+    "id": "en2-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the Vietnamese meaning of: flat",
+    "answer": "căn hộ"
+  },
+  {
+    "id": "en2-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the Vietnamese meaning of: street",
+    "answer": "đường"
+  },
+  {
+    "id": "en2-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 2 – Our homes",
+    "prompt": "Choose the Vietnamese meaning of: bedroom",
+    "answer": "phòng ngủ"
+  },
+  {
+    "id": "en3-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the English word for: Nhật Bản",
+    "answer": "Japan"
+  },
+  {
+    "id": "en3-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the English word for: Úc",
+    "answer": "Australia"
+  },
+  {
+    "id": "en3-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the English word for: Thái Lan",
+    "answer": "Thailand"
+  },
+  {
+    "id": "en3-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the English word for: Malaysia",
+    "answer": "Malaysia"
+  },
+  {
+    "id": "en3-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the Vietnamese meaning of: Japan",
+    "answer": "Nhật Bản"
+  },
+  {
+    "id": "en3-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the Vietnamese meaning of: Australia",
+    "answer": "Úc"
+  },
+  {
+    "id": "en3-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the Vietnamese meaning of: Thailand",
+    "answer": "Thái Lan"
+  },
+  {
+    "id": "en3-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 3 – My foreign friends",
+    "prompt": "Choose the Vietnamese meaning of: Malaysia",
+    "answer": "Malaysia"
+  },
+  {
+    "id": "en4-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the English word for: đọc sách",
+    "answer": "reading"
+  },
+  {
+    "id": "en4-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the English word for: bơi",
+    "answer": "swimming"
+  },
+  {
+    "id": "en4-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the English word for: vẽ",
+    "answer": "drawing"
+  },
+  {
+    "id": "en4-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the English word for: nấu ăn",
+    "answer": "cooking"
+  },
+  {
+    "id": "en4-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the Vietnamese meaning of: reading",
+    "answer": "đọc sách"
+  },
+  {
+    "id": "en4-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the Vietnamese meaning of: swimming",
+    "answer": "bơi"
+  },
+  {
+    "id": "en4-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the Vietnamese meaning of: drawing",
+    "answer": "vẽ"
+  },
+  {
+    "id": "en4-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 4 – Our free-time activities",
+    "prompt": "Choose the Vietnamese meaning of: cooking",
+    "answer": "nấu ăn"
+  },
+  {
+    "id": "en5-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the English word for: bác sĩ",
+    "answer": "doctor"
+  },
+  {
+    "id": "en5-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the English word for: giáo viên",
+    "answer": "teacher"
+  },
+  {
+    "id": "en5-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the English word for: phi công",
+    "answer": "pilot"
+  },
+  {
+    "id": "en5-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the English word for: nông dân",
+    "answer": "farmer"
+  },
+  {
+    "id": "en5-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the Vietnamese meaning of: doctor",
+    "answer": "bác sĩ"
+  },
+  {
+    "id": "en5-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the Vietnamese meaning of: teacher",
+    "answer": "giáo viên"
+  },
+  {
+    "id": "en5-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the Vietnamese meaning of: pilot",
+    "answer": "phi công"
+  },
+  {
+    "id": "en5-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 5 – My future job",
+    "prompt": "Choose the Vietnamese meaning of: farmer",
+    "answer": "nông dân"
+  },
+  {
+    "id": "en6-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the English word for: thư viện",
+    "answer": "library"
+  },
+  {
+    "id": "en6-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the English word for: nhà thể chất",
+    "answer": "gym"
+  },
+  {
+    "id": "en6-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the English word for: lớp học",
+    "answer": "classroom"
+  },
+  {
+    "id": "en6-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the English word for: phòng máy tính",
+    "answer": "computer room"
+  },
+  {
+    "id": "en6-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the Vietnamese meaning of: library",
+    "answer": "thư viện"
+  },
+  {
+    "id": "en6-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the Vietnamese meaning of: gym",
+    "answer": "nhà thể chất"
+  },
+  {
+    "id": "en6-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the Vietnamese meaning of: classroom",
+    "answer": "lớp học"
+  },
+  {
+    "id": "en6-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 6 – Our school rooms",
+    "prompt": "Choose the Vietnamese meaning of: computer room",
+    "answer": "phòng máy tính"
+  },
+  {
+    "id": "en7-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the English word for: hát",
+    "answer": "singing"
+  },
+  {
+    "id": "en7-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the English word for: vẽ tranh",
+    "answer": "painting"
+  },
+  {
+    "id": "en7-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the English word for: đọc sách",
+    "answer": "reading"
+  },
+  {
+    "id": "en7-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the English word for: nhảy múa",
+    "answer": "dancing"
+  },
+  {
+    "id": "en7-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the Vietnamese meaning of: singing",
+    "answer": "hát"
+  },
+  {
+    "id": "en7-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the Vietnamese meaning of: painting",
+    "answer": "vẽ tranh"
+  },
+  {
+    "id": "en7-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the Vietnamese meaning of: reading",
+    "answer": "đọc sách"
+  },
+  {
+    "id": "en7-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 7 – Our favourite school activities",
+    "prompt": "Choose the Vietnamese meaning of: dancing",
+    "answer": "nhảy múa"
+  },
+  {
+    "id": "en8-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the English word for: bàn học",
+    "answer": "desk"
+  },
+  {
+    "id": "en8-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the English word for: ghế",
+    "answer": "chair"
+  },
+  {
+    "id": "en8-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the English word for: bảng",
+    "answer": "board"
+  },
+  {
+    "id": "en8-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the English word for: đồng hồ",
+    "answer": "clock"
+  },
+  {
+    "id": "en8-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the Vietnamese meaning of: desk",
+    "answer": "bàn học"
+  },
+  {
+    "id": "en8-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the Vietnamese meaning of: chair",
+    "answer": "ghế"
+  },
+  {
+    "id": "en8-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the Vietnamese meaning of: board",
+    "answer": "bảng"
+  },
+  {
+    "id": "en8-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 8 – In our classroom",
+    "prompt": "Choose the Vietnamese meaning of: clock",
+    "answer": "đồng hồ"
+  },
+  {
+    "id": "en9-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the English word for: đạp xe",
+    "answer": "cycling"
+  },
+  {
+    "id": "en9-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the English word for: cắm trại",
+    "answer": "camping"
+  },
+  {
+    "id": "en9-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the English word for: câu cá",
+    "answer": "fishing"
+  },
+  {
+    "id": "en9-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the English word for: chạy bộ",
+    "answer": "running"
+  },
+  {
+    "id": "en9-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the Vietnamese meaning of: cycling",
+    "answer": "đạp xe"
+  },
+  {
+    "id": "en9-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the Vietnamese meaning of: camping",
+    "answer": "cắm trại"
+  },
+  {
+    "id": "en9-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the Vietnamese meaning of: fishing",
+    "answer": "câu cá"
+  },
+  {
+    "id": "en9-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 9 – Our outdoor activities",
+    "prompt": "Choose the Vietnamese meaning of: running",
+    "answer": "chạy bộ"
+  },
+  {
+    "id": "en10-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the English word for: bảo tàng",
+    "answer": "museum"
+  },
+  {
+    "id": "en10-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the English word for: sở thú",
+    "answer": "zoo"
+  },
+  {
+    "id": "en10-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the English word for: công viên",
+    "answer": "park"
+  },
+  {
+    "id": "en10-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the English word for: xe buýt",
+    "answer": "bus"
+  },
+  {
+    "id": "en10-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the Vietnamese meaning of: museum",
+    "answer": "bảo tàng"
+  },
+  {
+    "id": "en10-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the Vietnamese meaning of: zoo",
+    "answer": "sở thú"
+  },
+  {
+    "id": "en10-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the Vietnamese meaning of: park",
+    "answer": "công viên"
+  },
+  {
+    "id": "en10-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 10 – Our school trip",
+    "prompt": "Choose the Vietnamese meaning of: bus",
+    "answer": "xe buýt"
+  },
+  {
+    "id": "en11-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the English word for: mẹ",
+    "answer": "mother"
+  },
+  {
+    "id": "en11-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the English word for: bố",
+    "answer": "father"
+  },
+  {
+    "id": "en11-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the English word for: chị em gái",
+    "answer": "sister"
+  },
+  {
+    "id": "en11-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the English word for: anh em trai",
+    "answer": "brother"
+  },
+  {
+    "id": "en11-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the Vietnamese meaning of: mother",
+    "answer": "mẹ"
+  },
+  {
+    "id": "en11-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the Vietnamese meaning of: father",
+    "answer": "bố"
+  },
+  {
+    "id": "en11-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the Vietnamese meaning of: sister",
+    "answer": "chị em gái"
+  },
+  {
+    "id": "en11-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 11 – Family time",
+    "prompt": "Choose the Vietnamese meaning of: brother",
+    "answer": "anh em trai"
+  },
+  {
+    "id": "en12-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the English word for: hoa",
+    "answer": "flowers"
+  },
+  {
+    "id": "en12-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the English word for: tiền lì xì",
+    "answer": "lucky money"
+  },
+  {
+    "id": "en12-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the English word for: pháo hoa",
+    "answer": "fireworks"
+  },
+  {
+    "id": "en12-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the English word for: hoa đào",
+    "answer": "peach blossoms"
+  },
+  {
+    "id": "en12-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the Vietnamese meaning of: flowers",
+    "answer": "hoa"
+  },
+  {
+    "id": "en12-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the Vietnamese meaning of: lucky money",
+    "answer": "tiền lì xì"
+  },
+  {
+    "id": "en12-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the Vietnamese meaning of: fireworks",
+    "answer": "pháo hoa"
+  },
+  {
+    "id": "en12-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 12 – Our Tet holiday",
+    "prompt": "Choose the Vietnamese meaning of: peach blossoms",
+    "answer": "hoa đào"
+  },
+  {
+    "id": "en13-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the English word for: sinh nhật",
+    "answer": "birthday"
+  },
+  {
+    "id": "en13-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the English word for: bánh kem",
+    "answer": "cake"
+  },
+  {
+    "id": "en13-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the English word for: quà",
+    "answer": "present"
+  },
+  {
+    "id": "en13-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the English word for: bữa tiệc",
+    "answer": "party"
+  },
+  {
+    "id": "en13-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the Vietnamese meaning of: birthday",
+    "answer": "sinh nhật"
+  },
+  {
+    "id": "en13-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the Vietnamese meaning of: cake",
+    "answer": "bánh kem"
+  },
+  {
+    "id": "en13-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the Vietnamese meaning of: present",
+    "answer": "quà"
+  },
+  {
+    "id": "en13-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 13 – Our special days",
+    "prompt": "Choose the Vietnamese meaning of: party",
+    "answer": "bữa tiệc"
+  },
+  {
+    "id": "en14-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the English word for: tập thể dục",
+    "answer": "exercise"
+  },
+  {
+    "id": "en14-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the English word for: nước",
+    "answer": "water"
+  },
+  {
+    "id": "en14-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the English word for: rau",
+    "answer": "vegetables"
+  },
+  {
+    "id": "en14-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the English word for: ngủ",
+    "answer": "sleep"
+  },
+  {
+    "id": "en14-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the Vietnamese meaning of: exercise",
+    "answer": "tập thể dục"
+  },
+  {
+    "id": "en14-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the Vietnamese meaning of: water",
+    "answer": "nước"
+  },
+  {
+    "id": "en14-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the Vietnamese meaning of: vegetables",
+    "answer": "rau"
+  },
+  {
+    "id": "en14-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 14 – Staying healthy",
+    "prompt": "Choose the Vietnamese meaning of: sleep",
+    "answer": "ngủ"
+  },
+  {
+    "id": "en15-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the English word for: đau đầu",
+    "answer": "headache"
+  },
+  {
+    "id": "en15-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the English word for: đau răng",
+    "answer": "toothache"
+  },
+  {
+    "id": "en15-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the English word for: sốt",
+    "answer": "fever"
+  },
+  {
+    "id": "en15-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the English word for: ho",
+    "answer": "cough"
+  },
+  {
+    "id": "en15-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the Vietnamese meaning of: headache",
+    "answer": "đau đầu"
+  },
+  {
+    "id": "en15-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the Vietnamese meaning of: toothache",
+    "answer": "đau răng"
+  },
+  {
+    "id": "en15-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the Vietnamese meaning of: fever",
+    "answer": "sốt"
+  },
+  {
+    "id": "en15-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 15 – Our health",
+    "prompt": "Choose the Vietnamese meaning of: cough",
+    "answer": "ho"
+  },
+  {
+    "id": "en16-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the English word for: mùa xuân",
+    "answer": "spring"
+  },
+  {
+    "id": "en16-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the English word for: mùa hè",
+    "answer": "summer"
+  },
+  {
+    "id": "en16-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the English word for: mùa thu",
+    "answer": "autumn"
+  },
+  {
+    "id": "en16-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the English word for: mùa đông",
+    "answer": "winter"
+  },
+  {
+    "id": "en16-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the Vietnamese meaning of: spring",
+    "answer": "mùa xuân"
+  },
+  {
+    "id": "en16-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the Vietnamese meaning of: summer",
+    "answer": "mùa hè"
+  },
+  {
+    "id": "en16-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the Vietnamese meaning of: autumn",
+    "answer": "mùa thu"
+  },
+  {
+    "id": "en16-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 16 – Seasons and the weather",
+    "prompt": "Choose the Vietnamese meaning of: winter",
+    "answer": "mùa đông"
+  },
+  {
+    "id": "en17-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the English word for: vua",
+    "answer": "king"
+  },
+  {
+    "id": "en17-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the English word for: nữ hoàng",
+    "answer": "queen"
+  },
+  {
+    "id": "en17-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the English word for: cáo",
+    "answer": "fox"
+  },
+  {
+    "id": "en17-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the English word for: thỏ",
+    "answer": "rabbit"
+  },
+  {
+    "id": "en17-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the Vietnamese meaning of: king",
+    "answer": "vua"
+  },
+  {
+    "id": "en17-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the Vietnamese meaning of: queen",
+    "answer": "nữ hoàng"
+  },
+  {
+    "id": "en17-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the Vietnamese meaning of: fox",
+    "answer": "cáo"
+  },
+  {
+    "id": "en17-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 17 – Stories for children",
+    "prompt": "Choose the Vietnamese meaning of: rabbit",
+    "answer": "thỏ"
+  },
+  {
+    "id": "en18-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the English word for: xe buýt",
+    "answer": "bus"
+  },
+  {
+    "id": "en18-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the English word for: tàu hỏa",
+    "answer": "train"
+  },
+  {
+    "id": "en18-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the English word for: máy bay",
+    "answer": "plane"
+  },
+  {
+    "id": "en18-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the English word for: xe đạp",
+    "answer": "bicycle"
+  },
+  {
+    "id": "en18-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the Vietnamese meaning of: bus",
+    "answer": "xe buýt"
+  },
+  {
+    "id": "en18-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the Vietnamese meaning of: train",
+    "answer": "tàu hỏa"
+  },
+  {
+    "id": "en18-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the Vietnamese meaning of: plane",
+    "answer": "máy bay"
+  },
+  {
+    "id": "en18-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 18 – Means of transport",
+    "prompt": "Choose the Vietnamese meaning of: bicycle",
+    "answer": "xe đạp"
+  },
+  {
+    "id": "en19-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the English word for: bãi biển",
+    "answer": "beach"
+  },
+  {
+    "id": "en19-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the English word for: núi",
+    "answer": "mountain"
+  },
+  {
+    "id": "en19-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the English word for: bảo tàng",
+    "answer": "museum"
+  },
+  {
+    "id": "en19-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the English word for: đền",
+    "answer": "temple"
+  },
+  {
+    "id": "en19-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the Vietnamese meaning of: beach",
+    "answer": "bãi biển"
+  },
+  {
+    "id": "en19-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the Vietnamese meaning of: mountain",
+    "answer": "núi"
+  },
+  {
+    "id": "en19-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the Vietnamese meaning of: museum",
+    "answer": "bảo tàng"
+  },
+  {
+    "id": "en19-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 19 – Places of interest",
+    "prompt": "Choose the Vietnamese meaning of: temple",
+    "answer": "đền"
+  },
+  {
+    "id": "en20-0",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the English word for: kỳ nghỉ",
+    "answer": "holiday"
+  },
+  {
+    "id": "en20-1",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the English word for: khách sạn",
+    "answer": "hotel"
+  },
+  {
+    "id": "en20-2",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the English word for: bơi",
+    "answer": "swimming"
+  },
+  {
+    "id": "en20-3",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the English word for: chuyến đi",
+    "answer": "trip"
+  },
+  {
+    "id": "en20-4",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the Vietnamese meaning of: holiday",
+    "answer": "kỳ nghỉ"
+  },
+  {
+    "id": "en20-5",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the Vietnamese meaning of: hotel",
+    "answer": "khách sạn"
+  },
+  {
+    "id": "en20-6",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the Vietnamese meaning of: swimming",
+    "answer": "bơi"
+  },
+  {
+    "id": "en20-7",
+    "subject": "Tiếng Anh",
+    "title": "Unit 20 – Our summer holidays",
+    "prompt": "Choose the Vietnamese meaning of: trip",
+    "answer": "chuyến đi"
+  }
+]

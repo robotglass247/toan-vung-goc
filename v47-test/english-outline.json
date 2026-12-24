@@ -1,0 +1,452 @@
+[
+  {
+    "unit": 1,
+    "title": "ALL ABOUT ME",
+    "items": [
+      {
+        "q": "Khi muốn hỏi về thông tin cá nhân của một người, ta sử dụng cấu trúc sau:",
+        "pattern": "Can you tell me about yourself?\nI’m in ____________________.\nI live in the________________.",
+        "example": "Can you tell me about yourself? (Bạn có thể giới thiệu về bản thân mình không?)\n  I’m in Class 5B. I live in the city. (Tớ học lớp 5B. Tớ sống ở thành phố.)"
+      },
+      {
+        "q": "Khi muốn hỏi về điều gì mà ai đó thích, ta sử dụng cấu trúc sau:",
+        "pattern": "What’s your favourite _____________________?\nIt’s____________________________________.",
+        "example": "What’s your favourite subject? (Môn học yêu thích của bạn là gì?)\n             It's English. (Đó là môn Tiếng Anh.)\n  Example 2: What’s your favourite color? (Màu yêu thích của bạn là gì?)\n              It's red. (Đó là màu đỏ.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi thông tin cá nhân của một người",
+        "answer": "Can you tell me about yourself?"
+      },
+      {
+        "q": "Hỏi môn học yêu thích",
+        "answer": "What’s your favourite subject?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "tên",
+        "en": "name"
+      },
+      {
+        "vi": "tuổi",
+        "en": "age"
+      },
+      {
+        "vi": "sở thích",
+        "en": "hobby"
+      },
+      {
+        "vi": "địa chỉ",
+        "en": "address"
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "title": "OUR HOMES",
+    "items": [
+      {
+        "q": "Hỏi – đáp về nơi ở của ai đó. Do you live in this/ that___________?",
+        "pattern": "Yes, I do.\nNo, I don’t.",
+        "example": "Do you live in this building? (Có phải bạn sống ở toà nhà này không?)\n             Yes, I do. (Đúng vậy)"
+      },
+      {
+        "q": "Hỏi – đáp về địa chỉ của ai đó. What is your address?",
+        "pattern": "It’s + địa chỉ.",
+        "example": "What is your address? (Địa chỉ sống của bạn ở đâu?)\n  It’s 100 London Street. (Đó là ở số 100 đường London.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi bạn có sống ở tòa nhà này không",
+        "answer": "Do you live in this building?"
+      },
+      {
+        "q": "Hỏi địa chỉ",
+        "answer": "What is your address?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "nhà",
+        "en": "house"
+      },
+      {
+        "vi": "căn hộ",
+        "en": "flat"
+      },
+      {
+        "vi": "đường",
+        "en": "street"
+      },
+      {
+        "vi": "phòng ngủ",
+        "en": "bedroom"
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "title": "MY FOREIGN FRIENDS",
+    "items": [
+      {
+        "q": "Khi muốn hỏi về quốc tịch của một người, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "What nationality is he/ she?\nHe/ she is + quốc tịch.",
+        "example": "What nationality is Mary? (Mary có quốc tịch gì?)\n             She is Australian. (Cô ấy có quốc tịch Úc.)"
+      },
+      {
+        "q": "Khi muốn hỏi về tính cách của một người, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "What is he/she like?\nHe/ She + is + adj.",
+        "example": "What is he like? (Anh ấy có tính cách như thế nào?)\n             He is very friendly. (Anh ấy là người rất thân thiện.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi quốc tịch của Mary",
+        "answer": "What nationality is Mary?"
+      },
+      {
+        "q": "Hỏi tính cách của anh ấy",
+        "answer": "What is he like?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "Nhật Bản",
+        "en": "Japan"
+      },
+      {
+        "vi": "Úc",
+        "en": "Australia"
+      },
+      {
+        "vi": "Thái Lan",
+        "en": "Thailand"
+      },
+      {
+        "vi": "Malaysia",
+        "en": "Malaysia"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "title": "OUR FREE - TIME ACTIVITIES",
+    "items": [
+      {
+        "q": "Khi muốn hỏi về việc ai đó thích làm gì vào thời gian rảnh, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "What do you like + Ving + in your free time ?\nI + like + Ving.",
+        "example": "What do you like doing in your free time? (Bạn thích làm gì vào lúc rảnh rỗi?)\n         I like reading books. (Tôi thích đọc sách.)"
+      },
+      {
+        "q": "Khi muốn hỏi về việc ai đó làm gì vào dịp cuối tuần, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "What do you do at the weekend?\nS + V +___________________.",
+        "example": "What do you do at the weekend? (Bạn làm gì vào dịp cuối tuần?)\n         I often go fishing. (Tôi thường đi câu.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi bạn thích làm gì lúc rảnh",
+        "answer": "What do you like doing in your free time?"
+      },
+      {
+        "q": "Hỏi bạn làm gì cuối tuần",
+        "answer": "What do you do at the weekend?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "đọc sách",
+        "en": "reading"
+      },
+      {
+        "vi": "bơi",
+        "en": "swimming"
+      },
+      {
+        "vi": "vẽ",
+        "en": "drawing"
+      },
+      {
+        "vi": "nấu ăn",
+        "en": "cooking"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "title": "MY FUTURE JOBS",
+    "items": [
+      {
+        "q": "Khi muốn hỏi về nghề nghiệp mà ai đó muốn làm trong tương lai, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "What would + S + like to be in the future?\nS + would like to be + a/an ______________________.",
+        "example": "What would you like to be in the future? (Bạn muốn làm gì trong tương lai?)\nI would like to be a teacher. (Tôi muốn trở thành một giáo viên.)"
+      },
+      {
+        "q": "Khi muốn hỏi về lý do tại sao ai đó muốn làm nghề gì, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "Why would + S + like to be _____________________?\nBecause S + would like to ______________________.",
+        "example": "Why would he like to be a gardener? (Tại sao anh ấy muốn trở thành một người thợ\nlàm vườn?)\n          Because he would like to grow flowers. (Bởi vì anh ấy muốn trồng hoa.)"
+      },
+      {
+        "q": "Lưu ý",
+        "pattern": "Would like = ‘d like",
+        "example": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi nghề nghiệp tương lai",
+        "answer": "What would you like to be in the future?"
+      },
+      {
+        "q": "Hỏi vì sao anh ấy muốn làm người làm vườn",
+        "answer": "Why would he like to be a gardener?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "bác sĩ",
+        "en": "doctor"
+      },
+      {
+        "vi": "giáo viên",
+        "en": "teacher"
+      },
+      {
+        "vi": "phi công",
+        "en": "pilot"
+      },
+      {
+        "vi": "nông dân",
+        "en": "farmer"
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "title": "OUR SCHOOL ROOMS",
+    "items": [
+      {
+        "q": "Khi muốn hỏi về vị trí của phòng học trong trường, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "Where’s the + ____________________?\nIt’s on the +______________________.",
+        "example": "Where is the Art room? (Phòng Mỹ thuật nằm ở đâu vậy?)\n           It’s on the first floor. (Nó nằm ở tầng một.)"
+      },
+      {
+        "q": "Khi muốn hỏi về đường đến một địa điểm nào đó, ta có thể sử dụng cấu trúc sau:",
+        "pattern": "Could you tell me the way to the + địa điểm, please?\nV (chỉ phương hướng) +_____________________.",
+        "example": "Could you tell me the way to the music room, please? (Bạn có thể chỉ cho tôi\nđường tới phòng âm nhạc được không?)\n          Go past the library and turn right. (Đi qua thư viện rồi rẽ phải.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi vị trí phòng Mỹ thuật",
+        "answer": "Where is the Art room?"
+      },
+      {
+        "q": "Hỏi đường đến phòng âm nhạc",
+        "answer": "Could you tell me the way to the music room, please?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "thư viện",
+        "en": "library"
+      },
+      {
+        "vi": "nhà thể chất",
+        "en": "gym"
+      },
+      {
+        "vi": "lớp học",
+        "en": "classroom"
+      },
+      {
+        "vi": "phòng máy tính",
+        "en": "computer room"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "title": "OUR FAVOURITE SCHOOL ACTIVITIES",
+    "items": [
+      {
+        "q": "Khi muốn hỏi và trả lời về hoạt động yêu thích ở trường của ai đó, ta sử dụng cấu trúc sau:",
+        "pattern": "What school activity does she/he like?\nShe/ he likes __________________.",
+        "example": "What school activity does he like? (Hoạt động nào ở trường mà anh ấy thích?)\n           He likes reading books. (Anh ấy thích đọc sách.)"
+      },
+      {
+        "q": "Khi muốn hỏi và trả lời về lý do tại sao người đó lại thích hoạt động này, , ta sử dụng cấu trúc sau:",
+        "pattern": "Why does he/she like _______________?\nBecause he/she thinks it’s____________.",
+        "example": "Why does Mary like doing projects? (Tại sao Mary thích làm bài tập dự án?)\n          Because she thinks it’s very useful. (Bởi vì cô ấy nghĩ nó rất hữu ích.)"
+      },
+      {
+        "q": "Lưu ý:",
+        "pattern": "- Đối với ngôi thứ 3 số ít (she/ he/ it), động từ phải chia bằng cách thêm -s hoặc -es vào đằng\nsau động từ.\n- Like + V-ing/ to +V.",
+        "example": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi hoạt động ở trường anh ấy thích",
+        "answer": "What school activity does he like?"
+      },
+      {
+        "q": "Hỏi vì sao Mary thích làm dự án",
+        "answer": "Why does Mary like doing projects?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "hát",
+        "en": "singing"
+      },
+      {
+        "vi": "vẽ tranh",
+        "en": "painting"
+      },
+      {
+        "vi": "đọc sách",
+        "en": "reading"
+      },
+      {
+        "vi": "nhảy múa",
+        "en": "dancing"
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "title": "IN OUR CLASSROOM",
+    "items": [
+      {
+        "q": "Khi muốn hỏi và trả lời về vị trí của đồ dùng học tập, ta sử dụng cấu trúc sau:",
+        "pattern": "Where + be + the ____________?\nS + be + vị trí.",
+        "example": "Where are the books? (Những quyển sách nằm ở đâu?)\n         They are on the desk. (Chúng ở trên bàn.)"
+      },
+      {
+        "q": "Khi muốn hỏi và trả lời về cái gì đó thuộc sở hữu của ai, ta sử dụng cấu trúc sau:",
+        "pattern": "Whose + N + is this?\nIt’s ____________________.",
+        "example": "Whose crayon is this? (Chiếc bút màu này là của ai?)\n         It’s Linda’s. (Nó là bút của Linda.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi vị trí những quyển sách",
+        "answer": "Where are the books?"
+      },
+      {
+        "q": "Hỏi chiếc bút màu này của ai",
+        "answer": "Whose crayon is this?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "bàn học",
+        "en": "desk"
+      },
+      {
+        "vi": "ghế",
+        "en": "chair"
+      },
+      {
+        "vi": "bảng",
+        "en": "board"
+      },
+      {
+        "vi": "đồng hồ",
+        "en": "clock"
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "title": "OUR OUTDOOR ACTIVITIES",
+    "items": [
+      {
+        "q": "Khi muốn hỏi và trả lời về việc có phải ai đó đã ở đâu trong quá khứ, ta sử dụng cấu trúc sau:",
+        "pattern": "Were you at the + địa điểm + yesterday?\nYes, we were.\nNo, we weren’t.",
+        "example": "Were you at the campsite yesterday? (Bạn đã ở khu cắm trại ngày hôm qua phải\nkhông?)\n          Yes, we were. (Đúng vậy.)"
+      },
+      {
+        "q": "Khi muốn hỏi và trả lời về ai đó đã làm gì trong quá khứ, ta sử dụng cấu trúc sau:",
+        "pattern": "What did you do yesterday?\nWe + V quá khứ +____________________.",
+        "example": "What did you do yesterday? (Bạn đã làm gì vào ngày hôm qua?)\n    We went to the stadium. (Chúng tôi đã đi đến sân vận động.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi bạn đã ở khu cắm trại hôm qua phải không",
+        "answer": "Were you at the campsite yesterday?"
+      },
+      {
+        "q": "Hỏi bạn đã làm gì hôm qua",
+        "answer": "What did you do yesterday?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "đạp xe",
+        "en": "cycling"
+      },
+      {
+        "vi": "cắm trại",
+        "en": "camping"
+      },
+      {
+        "vi": "câu cá",
+        "en": "fishing"
+      },
+      {
+        "vi": "chạy bộ",
+        "en": "running"
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "title": "OUR SCHOOL TRIP",
+    "items": [
+      {
+        "q": "Khi muốn hỏi và trả lời về việc có phải ai đó đã đi đâu, ta sử dụng cấu trúc sau:",
+        "pattern": "Did + S + go to + địa điểm?\nYes, S + did.\nNo, S + didn’t.",
+        "example": "Did they go to Hoan Kiem Lake last week? (Họ đã đi hồ Hoàn Kiếm vào tuần trước\nphải không?)\n    Yes, they did."
+      },
+      {
+        "q": "Khi muốn hỏi và trả lời về việc ai đó đã làm gì ở một nơi nào, ta sử dụng cấu trúc sau:",
+        "pattern": "What did + S + do there?\nS + V quá khứ đơn + ____________________.",
+        "example": "What did they do there? (Họ đã làm gì ở đó vậy?)\nThey visited famous buildings. (Họ đã đi thăm các toà nhà nổi tiếng.)"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hỏi họ đã đi hồ Hoàn Kiếm tuần trước phải không",
+        "answer": "Did they go to Hoan Kiem Lake last week?"
+      },
+      {
+        "q": "Hỏi họ đã làm gì ở đó",
+        "answer": "What did they do there?"
+      }
+    ],
+    "vocab": [
+      {
+        "vi": "bảo tàng",
+        "en": "museum"
+      },
+      {
+        "vi": "sở thú",
+        "en": "zoo"
+      },
+      {
+        "vi": "công viên",
+        "en": "park"
+      },
+      {
+        "vi": "xe buýt",
+        "en": "bus"
+      }
+    ]
+  }
+]
